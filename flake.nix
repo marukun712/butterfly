@@ -23,6 +23,8 @@
         devShell = pkgs.mkShell {
           buildInputs = [
             pkgs.go
+            pkgs.biome
+            pkgs.bun
           ];
         };
       }

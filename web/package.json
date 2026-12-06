@@ -1,0 +1,35 @@
+{
+	"name": "butterfly-admin",
+	"version": "0.0.0",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"dev": "vite",
+		"build": "vite build",
+		"serve": "vite preview",
+		"lint": "oxlint src",
+		"typecheck": "tsc --noEmit"
+	},
+	"license": "MIT",
+	"devDependencies": {
+		"@solidjs/diagnostics": "^2.0.0",
+		"@solidjs/vite-plugin": "^3.0.0",
+		"eslint-plugin-solid": "~0.20.0",
+		"filesystem-routing": "0.5.0",
+		"oxlint": "~1.92.0",
+		"typescript": "^7.0.2",
+		"vite": "^8.1.5"
+	},
+	"dependencies": {
+		"@atproto/crypto": "^0.5.9",
+		"@solidjs/meta": "^2.0.0",
+		"@solidjs/router": "^2.0.0",
+		"@solidjs/web": "^2.0.0",
+		"solid-js": "^2.0.0",
+		"uint8arrays": "^6.1.1",
+		"zod": "^4.6.7"
+	},
+	"workspaces": [
+		"."
+	]
+}
